@@ -1,0 +1,18 @@
+/bin/
+*.exe
+*.dll
+*.so
+*.dylib
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# Go
+/vendor/
+
+# Tool outputs
+*.pcap
+hashes.txt
+wordlists/
