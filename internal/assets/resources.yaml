@@ -1,0 +1,1169 @@
+# Void — Cybersecurity Resource Catalog
+# Curated resources + community essentials
+
+categories:
+  - id: linux
+    name: Linux & Terminal
+    emoji: "🐧"
+    description: "Understanding computers starts here"
+
+  - id: networking
+    name: Networking
+    emoji: "🌐"
+    description: "You can't hack what you don't understand"
+
+  - id: programming
+    name: Programming
+    emoji: "💻"
+    description: "Learn by building, not coursing"
+
+  - id: web
+    name: Web Security
+    emoji: "🕸️"
+    description: "The biggest attack surface on earth"
+
+  - id: reversing
+    name: Reverse Engineering
+    emoji: "🔬"
+    description: "Make the binary confess"
+
+  - id: pwn
+    name: Binary Exploitation (Pwn)
+    emoji: "💥"
+    description: "Memory corruption and shellcode"
+
+  - id: crypto
+    name: Cryptography
+    emoji: "🔐"
+    description: "Math puzzles wearing a hoodie"
+
+  - id: forensics
+    name: Forensics & Stego
+    emoji: "🔍"
+    description: "Digging stuff out of files and traffic"
+
+  - id: osint
+    name: OSINT
+    emoji: "👁️"
+    description: "Finding things from public breadcrumbs"
+
+  - id: ai-security
+    name: AI & Agentic Security
+    emoji: "🤖"
+    description: "Hacking with and hacking AI"
+
+  - id: reading
+    name: Reading List
+    emoji: "📚"
+    description: "Real bug writeups rewire your brain"
+
+  - id: news
+    name: News & Feeds
+    emoji: "📡"
+    description: "Stay current without doomscrolling"
+
+  - id: practice
+    name: Practice Platforms
+    emoji: "🎯"
+    description: "Targets you're allowed to hit"
+
+  - id: primary
+    name: Primary Sources
+    emoji: "📜"
+    description: "RFCs, specs, source code"
+
+  - id: community
+    name: Communities
+    emoji: "👥"
+    description: "Find your people"
+
+  - id: ctf
+    name: CTF Resources
+    emoji: "🚩"
+    description: "Capture the flag — worked examples"
+
+  - id: wargames
+    name: Wargames
+    emoji: "⚔️"
+    description: "Always-on, learn at your pace"
+
+  - id: ctf-toolkit
+    name: CTF Toolkit
+    emoji: "🧰"
+    description: "Tools for every comp"
+
+  - id: people
+    name: People Who Explain
+    emoji: "🎓"
+    description: "Watch good players think out loud"
+
+  - id: browsers
+    name: Browsers & DevTools
+    emoji: "🌍"
+    description: "The best hacking classroom ever built"
+
+resources:
+  # ─── LINUX ───
+  - id: overthewire-bandit
+    name: "OverTheWire: Bandit"
+    category: linux
+    url: https://overthewire.org/wargames/bandit/
+    starred: true
+    type: wargame
+    description: "SSH into a box and puzzle your way up, level by level. Do this even if you skip everything else."
+
+  - id: arch-wiki
+    name: "Arch Wiki"
+    category: linux
+    url: https://wiki.archlinux.org/
+    starred: true
+    type: docs
+    description: "Secretly the Linux docs. Trains reading docs instead of SEO blogs."
+
+  - id: linux-journey
+    name: "Linux Journey"
+    category: linux
+    url: https://linuxjourney.com/
+    type: course
+    description: "Gentlest on-ramp if Linux is brand new."
+
+  - id: linux-command-line
+    name: "The Linux Command Line"
+    category: linux
+    url: https://linuxcommand.org/tlcl.php
+    type: book
+    description: "William Shotts' whole book, free. Learn the shell properly."
+
+  - id: explainshell
+    name: "explainshell.com"
+    category: linux
+    url: https://explainshell.com/
+    type: tool
+    description: "Paste a scary command, it explains every flag."
+
+  - id: tldr-pages
+    name: "tldr pages"
+    category: linux
+    url: https://tldr.sh/
+    type: docs
+    description: "Man pages but with actual examples."
+
+  - id: overthewire-leviathan
+    name: "OverTheWire: Leviathan"
+    category: linux
+    url: https://overthewire.org/wargames/leviathan/
+    type: wargame
+    description: "Bandit → Leviathan → Narnia rite of passage."
+
+  - id: overthewire-narnia
+    name: "OverTheWire: Narnia"
+    category: linux
+    url: https://overthewire.org/wargames/narnia/
+    type: wargame
+    description: "Binary exploitation wargame after Leviathan."
+
+  # ─── NETWORKING ───
+  - id: wizardzines
+    name: "Wizard Zines (Julia Evans)"
+    category: networking
+    url: https://wizardzines.com/
+    starred: true
+    type: zine
+    description: "Adorable comic-zines on DNS, TCP, HTTP. Start with the DNS one."
+
+  - id: how-dns-works
+    name: "How DNS Works"
+    category: networking
+    url: https://howdns.works/
+    type: comic
+    description: "Cute comic walking the full DNS lookup."
+
+  - id: hpbn
+    name: "High Performance Browser Networking"
+    category: networking
+    url: https://hpbn.co/
+    type: book
+    description: "Ilya Grigorik's deep dive into HTTP/TLS/TCP."
+
+  - id: beej-network
+    name: "Beej's Guide to Network Programming"
+    category: networking
+    url: https://beej.us/guide/bgnet/
+    type: book
+    description: "Classic sockets guide — feel networking by writing code."
+
+  - id: wireshark
+    name: "Wireshark"
+    category: networking
+    url: https://www.wireshark.org/
+    starred: true
+    type: tool
+    cli_tool: wireshark
+    description: "Stop reading about packets and watch your own."
+
+  # ─── PROGRAMMING ───
+  - id: automate-boring
+    name: "Automate the Boring Stuff"
+    category: programming
+    url: https://automatetheboringstuff.com/
+    type: book
+    description: "Learn Python by killing real annoyances."
+
+  - id: eloquent-js
+    name: "Eloquent JavaScript"
+    category: programming
+    url: https://eloquentjavascript.net/
+    type: book
+    description: "You cannot attack the web while scared of JS."
+
+  - id: tour-of-go
+    name: "A Tour of Go"
+    category: programming
+    url: https://go.dev/tour/
+    type: course
+    description: "Pick up Go when Python is too slow."
+
+  - id: go-by-example
+    name: "Go by Example"
+    category: programming
+    url: https://gobyexample.com/
+    type: docs
+    description: "Hands-on Go with annotated examples."
+
+  - id: mdn
+    name: "MDN Web Docs"
+    category: programming
+    url: https://developer.mozilla.org/
+    type: docs
+    description: "Reference for every browser API and HTTP header."
+
+  # ─── BROWSERS ───
+  - id: chrome-devtools
+    name: "Chrome DevTools"
+    category: browsers
+    url: https://developer.chrome.com/docs/devtools/
+    starred: true
+    type: docs
+    description: "Network tab, Application storage, Console — the single best hacking classroom."
+
+  - id: firefox-devtools
+    name: "Firefox Developer Tools"
+    category: browsers
+    url: https://firefox-source-docs.mozilla.org/devtools-user/
+    type: docs
+    description: "Alternative devtools with excellent network/debug panels."
+
+  - id: v8-docs
+    name: "V8 JavaScript Engine Docs"
+    category: browsers
+    url: https://v8.dev/docs
+    type: docs
+    description: "Understand the platform to break what's built on it."
+
+  - id: blink-docs
+    name: "Blink Rendering Engine"
+    category: browsers
+    url: https://www.chromium.org/blink/
+    type: docs
+    description: "Chromium's rendering engine internals."
+
+  # ─── WEB SECURITY ───
+  - id: portswigger-academy
+    name: "PortSwigger Web Security Academy"
+    category: web
+    url: https://portswigger.net/web-security
+    starred: true
+    type: course
+    description: "If you do ONE thing from Void, this. Free, interactive, world-class."
+
+  - id: owasp-top10
+    name: "OWASP Top 10"
+    category: web
+    url: https://owasp.org/www-project-top-ten/
+    type: docs
+    description: "Shared vocabulary for web vulnerability classes."
+
+  - id: owasp-wstg
+    name: "OWASP WSTG"
+    category: web
+    url: https://owasp.org/www-project-web-security-testing-guide/
+    type: docs
+    description: "Testing guide checklist — reference, not bedtime reading."
+
+  - id: web-app-hackers-handbook
+    name: "The Web Application Hacker's Handbook"
+    category: web
+    url: https://www.wiley.com/en-us/The+Web+Application+Hacker's+Handbook
+    type: book
+    description: "Dated in spots but still the best mental model."
+
+  - id: hacktricks
+    name: "HackTricks"
+    category: web
+    url: https://book.hacktricks.xyz/
+    starred: true
+    type: wiki
+    description: "Giant community wiki. Grep it when stuck mid-test."
+
+  - id: payloads-all-the-things
+    name: "PayloadsAllTheThings"
+    category: web
+    url: https://github.com/swisskyrepo/PayloadsAllTheThings
+    type: repo
+    description: "Payload/bypass cheat-sheet repo — keep open forever."
+
+  - id: pentesterlab
+    name: "PentesterLab"
+    category: web
+    url: https://pentesterlab.com/
+    type: platform
+    description: "Drill one bug class at a time until muscle memory."
+
+  - id: portswigger-labs
+    name: "PortSwigger Labs"
+    category: web
+    url: https://portswigger.net/web-security/all-labs
+    starred: true
+    type: platform
+    description: "Hundreds of free isolated web-vuln labs."
+
+  - id: portswigger-research
+    name: "PortSwigger Research"
+    category: web
+    url: https://portswigger.net/research
+    type: blog
+    description: "James Kettle & co inventing new web attack classes."
+
+  # ─── REVERSE ENGINEERING ───
+  - id: ghidra
+    name: "Ghidra"
+    category: reversing
+    url: https://ghidra-sre.org/
+    starred: true
+    type: tool
+    cli_tool: ghidra
+    description: "NSA's free reverse-engineering suite. Genuinely excellent."
+
+  - id: crackmes
+    name: "crackmes.one"
+    category: reversing
+    url: https://crackmes.one/
+    starred: true
+    type: platform
+    description: "Endless reverse-me binaries at every difficulty."
+
+  - id: re4b
+    name: "Reverse Engineering for Beginners"
+    category: reversing
+    url: https://beginners.re/
+    type: book
+    description: "Dennis Yurichev's enormous free book from assembly up."
+
+  - id: x64dbg
+    name: "x64dbg"
+    category: reversing
+    url: https://x64dbg.com/
+    type: tool
+    description: "Open-source Windows debugger."
+
+  - id: reversing-kr
+    name: "reversing.kr"
+    category: reversing
+    url: http://reversing.kr/
+    type: platform
+    description: "Clean pure reversing challenges."
+
+  - id: pma-book
+    name: "Practical Malware Analysis"
+    category: reversing
+    url: https://nostarch.com/malware
+    type: book
+    description: "When reversing turns into malware analysis."
+
+  - id: radare2
+    name: "Radare2 / Cutter"
+    category: reversing
+    url: https://rada.re/n/radare2.html
+    type: tool
+    cli_tool: r2
+    description: "Open-source reversing framework and GUI."
+
+  - id: angr
+    name: "angr"
+    category: reversing
+    url: https://angr.io/
+    type: tool
+    description: "Python binary analysis framework with symbolic execution."
+
+  # ─── PWN ───
+  - id: pwn-college
+    name: "pwn.college"
+    category: pwn
+    url: https://pwn.college/
+    starred: true
+    type: course
+    description: "Arizona State's entire offensive-security curriculum, free."
+
+  - id: nightmare-pwn
+    name: "Nightmare"
+    category: pwn
+    url: https://guyinatuxedo.github.io/
+    starred: true
+    type: course
+    description: "Free intro-to-pwn built around real CTF challenges."
+
+  - id: exploit-education
+    name: "Exploit Education"
+    category: pwn
+    url: https://exploit.education/
+    type: course
+    description: "Protostar/Phoenix — friendliest baby steps into memory corruption."
+
+  - id: rop-emporium
+    name: "ROP Emporium"
+    category: pwn
+    url: https://ropemporium.com/
+    type: platform
+    description: "Learn ROP one focused challenge at a time."
+
+  - id: pwnable-kr
+    name: "pwnable.kr"
+    category: pwn
+    url: https://pwnable.kr/
+    type: platform
+    description: "Beloved pwn challenges, easy → brutal."
+
+  - id: pwnable-tw
+    name: "pwnable.tw"
+    category: pwn
+    url: https://pwnable.tw/
+    type: platform
+    description: "Harder pwn challenge collection."
+
+  - id: pwntools
+    name: "pwntools"
+    category: pwn
+    url: https://docs.pwntools.com/
+    starred: true
+    type: tool
+    description: "Python library every pwn player lives inside."
+
+  - id: how2heap
+    name: "how2heap"
+    category: pwn
+    url: https://github.com/shellphish/how2heap
+    type: repo
+    description: "Shellphish's tour of heap exploitation."
+
+  # ─── CRYPTO ───
+  - id: cryptohack
+    name: "CryptoHack"
+    category: crypto
+    url: https://cryptohack.org/
+    starred: true
+    type: platform
+    description: "Best way to learn crypto. Gamified, modern."
+
+  - id: cryptopals
+    name: "Cryptopals"
+    category: crypto
+    url: https://cryptopals.com/
+    starred: true
+    type: course
+    description: "Break real crypto by implementing attacks yourself."
+
+  - id: boneh-shoup
+    name: "A Graduate Course in Applied Cryptography"
+    category: crypto
+    url: https://crypto.stanford.edu/~dabo/cryptobook/
+    type: book
+    description: "Boneh–Shoup — actual theory under the attacks."
+
+  - id: boneh-crypto1
+    name: "Dan Boneh's Crypto I"
+    category: crypto
+    url: https://www.coursera.org/learn/crypto
+    type: course
+    description: "Famous dense course, worth it if you commit."
+
+  - id: sageMath
+    name: "SageMath"
+    category: crypto
+    url: https://www.sagemath.org/
+    type: tool
+    cli_tool: sage
+    description: "Computer algebra for crypto CTF challenges."
+
+  # ─── FORENSICS ───
+  - id: volatility
+    name: "Volatility"
+    category: forensics
+    url: https://volatilityfoundation.org/
+    type: tool
+    cli_tool: volatility
+    description: "Standard for memory forensics."
+
+  - id: autopsy
+    name: "Autopsy / Sleuth Kit"
+    category: forensics
+    url: https://www.autopsy.com/
+    type: tool
+    description: "Disk forensics — what's on this image."
+
+  - id: cyberchef
+    name: "CyberChef"
+    category: forensics
+    url: https://gchq.github.io/CyberChef/
+    starred: true
+    type: tool
+    description: "Cyber swiss army knife — encodings, ciphers, hashing."
+
+  - id: binwalk
+    name: "binwalk"
+    category: forensics
+    url: https://github.com/ReFirmLabs/binwalk
+    type: tool
+    cli_tool: binwalk
+    description: "Firmware and file carving."
+
+  - id: exiftool
+    name: "exiftool"
+    category: forensics
+    url: https://exiftool.org/
+    type: tool
+    cli_tool: exiftool
+    description: "Read/write metadata from files."
+
+  - id: steghide
+    name: "steghide"
+    category: forensics
+    url: https://steghide.sourceforge.net/
+    type: tool
+    cli_tool: steghide
+    description: "Steganography hide/extract in images and audio."
+
+  - id: zsteg
+    name: "zsteg"
+    category: forensics
+    url: https://github.com/zed-0xff/zsteg
+    type: tool
+    description: "Detect steganography in PNG/BMP."
+
+  - id: foremost
+    name: "foremost"
+    category: forensics
+    url: https://github.com/korczis/foremost
+    type: tool
+    cli_tool: foremost
+    description: "File carving from disk images."
+
+  - id: aperisolve
+    name: "Aperi'Solve"
+    category: forensics
+    url: https://aperisolve.fr/
+    type: tool
+    description: "Throws stego tools at an image at once."
+
+  - id: stegsolve
+    name: "StegSolve"
+    category: forensics
+    url: https://github.com/Giotino/stegsolve
+    type: tool
+    description: "Image analysis for steganography CTFs."
+
+  - id: scalpel
+    name: "Scalpel"
+    category: forensics
+    url: https://github.com/sleuthkit/scalpel
+    type: tool
+    cli_tool: scalpel
+    description: "Fast file carver for forensics challenges."
+
+  # ─── OSINT ───
+  - id: osint-framework
+    name: "OSINT Framework"
+    category: osint
+    url: https://osintframework.com/
+    starred: true
+    type: tool
+    description: "Giant tree of OSINT tools by what you're finding."
+
+  - id: bellingcat-toolkit
+    name: "Bellingcat's Toolkit"
+    category: osint
+    url: https://www.bellingcat.com/resources/how-tos/
+    type: docs
+    description: "Investigative journalists — learn from the best."
+
+  - id: sherlock
+    name: "Sherlock"
+    category: osint
+    url: https://github.com/sherlock-project/sherlock
+    starred: true
+    type: tool
+    cli_tool: sherlock
+    description: "Hunt one username across hundreds of sites."
+
+  - id: inteltechniques
+    name: "IntelTechniques (Michael Bazzell)"
+    category: osint
+    url: https://inteltechniques.com/
+    type: docs
+    description: "Toolkit + books pros quietly swear by."
+
+  - id: trace-labs
+    name: "Trace Labs"
+    category: osint
+    url: https://www.tracelabs.org/
+    starred: true
+    type: platform
+    description: "OSINT CTFs helping find missing people."
+
+  - id: maltego
+    name: "Maltego"
+    category: osint
+    url: https://www.maltego.com/
+    type: tool
+    description: "Link analysis and OSINT graphing."
+
+  - id: theharvester
+    name: "theHarvester"
+    category: osint
+    url: https://github.com/laramies/theHarvester
+    type: tool
+    cli_tool: theHarvester
+    description: "Gather emails, subdomains, hosts from public sources."
+
+  - id: spiderfoot
+    name: "SpiderFoot"
+    category: osint
+    url: https://www.spiderfoot.net/
+    type: tool
+    description: "Automated OSINT reconnaissance."
+
+  # ─── AI SECURITY ───
+  - id: claude-code
+    name: "Claude Code"
+    category: ai-security
+    url: https://docs.anthropic.com/en/docs/claude-code
+    starred: true
+    type: tool
+    description: "Agent for reading codebases and JS bundles at scale."
+
+  - id: mcp
+    name: "Model Context Protocol (MCP)"
+    category: ai-security
+    url: https://modelcontextprotocol.io/
+    type: docs
+    description: "Hand agents your own tools — recon, proxy, shell."
+
+  - id: nuclei
+    name: "nuclei"
+    category: ai-security
+    url: https://github.com/projectdiscovery/nuclei
+    type: tool
+    cli_tool: nuclei
+    description: "Templated scanning — pairs with agents."
+
+  - id: caido
+    name: "Caido"
+    category: ai-security
+    url: https://caido.io/
+    type: tool
+    description: "Modern scriptable web proxy for agent workflows."
+
+  - id: big-sleep
+    name: "Project Zero: Big Sleep"
+    category: ai-security
+    url: https://googleprojectzero.blogspot.com/
+    starred: true
+    type: blog
+    description: "AI agent found a real exploitable 0-day."
+
+  - id: owasp-llm-top10
+    name: "OWASP Top 10 for LLM Apps"
+    category: ai-security
+    url: https://owasp.org/www-project-top-10-for-large-language-model-applications/
+    starred: true
+    type: docs
+    description: "Prompt injection is the new XSS."
+
+  - id: garak
+    name: "garak"
+    category: ai-security
+    url: https://github.com/leondz/garak
+    type: tool
+    description: "Vuln scanner for LLMs themselves."
+
+  # ─── READING ───
+  - id: hackerone-hacktivity
+    name: "HackerOne Hacktivity"
+    category: reading
+    url: https://hackerone.com/hacktivity
+    starred: true
+    type: platform
+    description: "Public disclosed bug bounty reports — grow a nose for bugs."
+
+  - id: disclosedh1
+    name: "@disclosedh1"
+    category: reading
+    url: https://x.com/disclosedh1
+    starred: true
+    type: feed
+    description: "Bot posting newly disclosed H1 reports."
+
+  - id: google-project-zero
+    name: "Google Project Zero"
+    category: reading
+    url: https://googleprojectzero.blogspot.com/
+    starred: true
+    type: blog
+    description: "Best offensive research team on earth."
+
+  - id: pwnie-awards
+    name: "Pwnie Awards"
+    category: reading
+    url: https://pwnies.com/
+    type: blog
+    description: "Curated year's most interesting bugs."
+
+  - id: liveoverflow
+    name: "LiveOverflow"
+    category: reading
+    url: https://www.youtube.com/c/LiveOverflow
+    starred: true
+    type: video
+    description: "Curiosity-first deep dives on how things break."
+
+  # ─── NEWS ───
+  - id: mental-outlaw
+    name: "Mental Outlaw"
+    category: news
+    url: https://www.youtube.com/c/MentalOutlaw
+    starred: true
+    type: video
+    description: "Privacy, opsec, security news — chronically based."
+
+  - id: seytonic
+    name: "Seytonic"
+    category: news
+    url: https://www.youtube.com/c/Seytonic
+    type: video
+    description: "Weekly hacking news and cursed hardware."
+
+  - id: lowlevel-tv
+    name: "LowLevel"
+    category: news
+    url: https://www.youtube.com/c/LowLevelTV
+    type: video
+    description: "Real CVEs and how exploits actually work."
+
+  - id: the-hacker-news
+    name: "The Hacker News"
+    category: news
+    url: https://thehackernews.com/
+    type: feed
+    description: "Daily what got popped today."
+
+  - id: bleepingcomputer
+    name: "BleepingComputer"
+    category: news
+    url: https://www.bleepingcomputer.com/
+    type: feed
+    description: "Security and breach headlines."
+
+  - id: r-netsec
+    name: "r/netsec"
+    category: news
+    url: https://reddit.com/r/netsec
+    starred: true
+    type: community
+    description: "Firehose of research, writeups, tools."
+
+  - id: r-cybersecurity
+    name: "r/cybersecurity"
+    category: news
+    url: https://reddit.com/r/cybersecurity
+    type: community
+    description: "Broader security community discussions."
+
+  # ─── PRACTICE ───
+  - id: hackthebox
+    name: "Hack The Box"
+    category: practice
+    url: https://www.hackthebox.com/
+    type: platform
+    description: "Classic vulnerable machines, gentle to evil."
+
+  - id: tryhackme
+    name: "TryHackMe"
+    category: practice
+    url: https://tryhackme.com/
+    type: platform
+    description: "Friendliest start with guided rooms."
+
+  - id: vulnhub
+    name: "VulnHub"
+    category: practice
+    url: https://www.vulnhub.com/
+    type: platform
+    description: "Downloadable vulnerable VMs, offline, no timers."
+
+  - id: root-me
+    name: "Root-Me"
+    category: practice
+    url: https://www.root-me.org/
+    type: platform
+    description: "Hundreds of bite-sized challenges. Criminally underrated."
+
+  - id: cyberdefenders
+    name: "CyberDefenders"
+    category: practice
+    url: https://cyberdefenders.org/
+    type: platform
+    description: "Blue team and forensics challenges."
+
+  - id: offensive-security-proving-grounds
+    name: "OffSec Proving Grounds"
+    category: practice
+    url: https://www.offsec.com/labs/
+    type: platform
+    description: "OSCP-style practice machines."
+
+  # ─── PRIMARY SOURCES ───
+  - id: rfcs
+    name: "RFCs"
+    category: primary
+    url: https://www.rfc-editor.org/
+    starred: true
+    type: docs
+    description: "Actual internet standards. Read the spec, not the summary."
+
+  - id: source-code
+    name: "Source Code (FOSS)"
+    category: primary
+    url: https://github.com/explore
+    starred: true
+    type: docs
+    description: "Most underrated skill — read the code of tools you use."
+
+  # ─── COMMUNITY ───
+  - id: ctftime
+    name: "CTFtime"
+    category: community
+    url: https://ctftime.org/
+    starred: true
+    type: platform
+    description: "Calendar of every CTF, rankings, writeups."
+
+  - id: ctftime-teams
+    name: "CTFtime Team Listings"
+    category: community
+    url: https://ctftime.org/teams
+    type: platform
+    description: "Find a team to play with."
+
+  - id: defcon-groups
+    name: "DEF CON Groups"
+    category: community
+    url: https://defcongroups.org/
+    type: community
+    description: "Local meetups — actual humans in a room."
+
+  - id: awesome-security
+    name: "Awesome Security (GitHub)"
+    category: community
+    url: https://github.com/sbilly/awesome-security
+    type: repo
+    description: "Massive curated security resource list."
+
+  # ─── CTF ───
+  - id: picoctf
+    name: "picoCTF"
+    category: ctf
+    url: https://picoctf.org/
+    starred: true
+    type: platform
+    description: "CMU beginner CTF, online all year. Best on-ramp."
+
+  - id: awesome-ctf
+    name: "Awesome CTF"
+    category: ctf
+    url: https://github.com/apsdehal/awesome-ctf
+    type: repo
+    description: "Curated CTF tools and resources."
+
+  - id: ctf-field-guide
+    name: "CTF Field Guide"
+    category: ctf
+    url: https://trailofbits.github.io/ctf/
+    type: docs
+    description: "Trail of Bits intro to how CTFs work."
+
+  # ─── WARGAMES ───
+  - id: microcorruption
+    name: "Microcorruption"
+    category: wargames
+    url: https://microcorruption.com/
+    starred: true
+    type: wargame
+    description: "Embedded/assembly CTF in browser, zero setup."
+
+  # ─── CTF TOOLKIT (also in tools.yaml) ───
+  - id: burp-suite
+    name: "Burp Suite"
+    category: ctf-toolkit
+    url: https://portswigger.net/burp
+    type: tool
+    description: "Intercept/modify/replay HTTP — web hacker's primary weapon."
+
+  - id: nmap-resource
+    name: "nmap"
+    category: ctf-toolkit
+    url: https://nmap.org/
+    type: tool
+    cli_tool: nmap
+    description: "What's running on this host."
+
+  - id: ffuf-resource
+    name: "ffuf"
+    category: ctf-toolkit
+    url: https://github.com/ffuf/ffuf
+    type: tool
+    cli_tool: ffuf
+    description: "Fast web fuzzer for paths, params, vhosts."
+
+  - id: gobuster-resource
+    name: "gobuster"
+    category: ctf-toolkit
+    url: https://github.com/OJ/gobuster
+    type: tool
+    cli_tool: gobuster
+    description: "Directory/DNS/vhost busting."
+
+  - id: hashcat-resource
+    name: "hashcat"
+    category: ctf-toolkit
+    url: https://hashcat.net/hashcat/
+    type: tool
+    cli_tool: hashcat
+    description: "GPU-accelerated password cracking."
+
+  - id: john-resource
+    name: "John the Ripper"
+    category: ctf-toolkit
+    url: https://www.openwall.com/john/
+    type: tool
+    cli_tool: john
+    description: "Classic password cracker."
+
+  - id: pwndbg
+    name: "pwndbg / GEF"
+    category: ctf-toolkit
+    url: https://github.com/pwndbg/pwndbg
+    type: tool
+    description: "Make gdb actually usable for exploitation."
+
+  # ─── PEOPLE ───
+  - id: ippsec
+    name: "IppSec"
+    category: people
+    url: https://ippsec.rocks/
+    starred: true
+    type: video
+    description: "HTB walkthroughs searchable by technique."
+
+  - id: john-hammond
+    name: "John Hammond"
+    category: people
+    url: https://www.youtube.com/c/JohnHammond010
+    type: video
+    description: "CTF solves, malware, general hacking."
+
+  - id: nahamsec
+    name: "NahamSec"
+    category: people
+    url: https://x.com/NahamSec
+    type: feed
+    description: "Bug bounty and web hacking content."
+
+  - id: jhaddix
+    name: "Jhaddix"
+    category: people
+    url: https://x.com/Jhaddix
+    type: feed
+    description: "Recon and bug bounty methodology."
+
+  - id: stok
+    name: "stok"
+    category: people
+    url: https://x.com/stokfredrik
+    type: feed
+    description: "Bug bounty tips and hacking content."
+
+  # ─── EXTRA ESSENTIALS ───
+  - id: seclists
+    name: "SecLists"
+    category: ctf-toolkit
+    url: https://github.com/danielmiessler/SecLists
+    starred: true
+    type: repo
+    description: "Wordlists, payloads, fuzzing lists — mandatory for any engagement."
+
+  - id: rockyou
+    name: "rockyou.txt wordlist"
+    category: ctf-toolkit
+    url: https://github.com/brannondorsey/naive-hashcat/releases/download/data/rockyou.txt
+    type: resource
+    description: "Classic password cracking wordlist."
+
+  - id: owasp-juice-shop
+    name: "OWASP Juice Shop"
+    category: practice
+    url: https://owasp.org/www-project-juice-shop/
+    starred: true
+    type: platform
+    description: "Intentionally insecure web app — practice every OWASP category."
+
+  - id: dvwa
+    name: "DVWA"
+    category: practice
+    url: https://github.com/digininja/DVWA
+    type: platform
+    description: "Damn Vulnerable Web Application — local lab staple."
+
+  - id: webgoat
+    name: "OWASP WebGoat"
+    category: practice
+    url: https://owasp.org/www-project-webgoat/
+    type: platform
+    description: "Guided insecure web app lessons."
+
+  - id: metasploit
+    name: "Metasploit Framework"
+    category: ctf-toolkit
+    url: https://github.com/rapid7/metasploit-framework
+    type: tool
+    description: "Exploitation framework — post-exploit and module testing."
+
+  - id: dirsearch
+    name: "dirsearch"
+    category: ctf-toolkit
+    url: https://github.com/maurosoria/dirsearch
+    type: tool
+    cli_tool: dirsearch
+    description: "Web path scanner — fast directory brute force."
+
+  - id: wfuzz
+    name: "wfuzz"
+    category: ctf-toolkit
+    url: https://github.com/xmendez/wfuzz
+    type: tool
+    cli_tool: wfuzz
+    description: "Web fuzzer for params, headers, auth."
+
+  - id: paramspider
+    name: "ParamSpider"
+    category: web
+    url: https://github.com/devanshbatham/ParamSpider
+    type: tool
+    description: "Mine parameters from web archives."
+
+  - id: waybackurls
+    name: "waybackurls"
+    category: recon
+    url: https://github.com/tomnomnom/waybackurls
+    type: tool
+    description: "Fetch URLs from Wayback Machine."
+
+  - id: gau
+    name: "gau"
+    category: recon
+    url: https://github.com/lc/gau
+    type: tool
+    description: "Get All URLs — AlienVault, Wayback, Common Crawl."
+
+  - id: ippsec-rocks
+    name: "ippsec.rocks"
+    category: people
+    url: https://ippsec.rocks/
+    type: tool
+    description: "Search IppSec HTB videos by technique."
+
+  - id: overthewire-krypton
+    name: "OverTheWire: Krypton"
+    category: crypto
+    url: https://overthewire.org/wargames/krypton/
+    type: wargame
+    description: "Crypto wargame — Caesar to RSA basics."
+
+  - id: overthewire-formula
+    name: "OverTheWire: Formula One"
+    category: forensics
+    url: https://overthewire.org/wargames/formulaone/
+    type: wargame
+    description: "Forensics wargame levels."
+
+  - id: android-ctf
+    name: "Android Security CTF"
+    category: practice
+    url: https://github.com/ashishb/android-security-awesome
+    type: repo
+    description: "Mobile/Android security resources and CTF lists."
+
+  - id: bug-bounty-platforms
+    name: "Bug Bounty Platforms"
+    category: practice
+    url: https://github.com/disclose/directory
+    type: repo
+    description: "Directory of bug bounty and VDP programs."
+
+  - id: hacktricks-cloud
+    name: "HackTricks Cloud"
+    category: web
+    url: https://cloud.hacktricks.xyz/
+    type: wiki
+    description: "AWS/Azure/GCP/K8s attack techniques."
+
+  - id: gtfoBins
+    name: "GTFOBins"
+    category: linux
+    url: https://gtfobins.github.io/
+    type: docs
+    description: "Unix binaries for privilege escalation bypass."
+
+  - id: lolbas
+    name: "LOLBAS"
+    category: linux
+    url: https://lolbas-project.github.io/
+    type: docs
+    description: "Living Off The Land Binaries — Windows privesc."
+
+  - id: wadcoms
+    name: "WADCOMS"
+    category: ad
+    url: https://wadcoms.github.io/
+    type: docs
+    description: "Interactive AD attack command reference."
+
+  - id: hackthebox-academy
+    name: "HTB Academy"
+    category: practice
+    url: https://academy.hackthebox.com/
+    type: course
+    description: "Structured modules from HTB team."
+
+  - id: oscp
+    name: "OSCP (OffSec)"
+    category: practice
+    url: https://www.offsec.com/courses/pen-200/
+    type: cert
+    description: "Cert for HR filters — not a learning strategy alone. Pair with building + labs."
+
+  - id: ohsint-writeup
+    name: "OhSINT (TryHackMe)"
+    category: osint
+    url: https://tryhackme.com/room/ohsint
+    type: platform
+    description: "Gentle OSINT worked example — pull a life from one photo."
+

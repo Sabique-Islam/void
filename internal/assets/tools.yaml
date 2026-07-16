@@ -1,0 +1,542 @@
+# Void — CLI Tool Registry with install guidance
+# Each tool maps to a binary checked by `void tools doctor`
+
+tools:
+  # ─── RECON ───
+  - id: nmap
+    name: nmap
+    category: recon
+    description: "Network discovery and port scanning"
+    check: "nmap --version"
+    install:
+      macos: "brew install nmap"
+      debian: "sudo apt install nmap"
+      arch: "sudo pacman -S nmap"
+      fedora: "sudo dnf install nmap"
+
+  - id: masscan
+    name: masscan
+    category: recon
+    description: "Fast async port scanner"
+    check: "masscan --version"
+    install:
+      macos: "brew install masscan"
+      debian: "sudo apt install masscan"
+      arch: "sudo pacman -S masscan"
+
+  - id: rustscan
+    name: rustscan
+    category: recon
+    description: "Modern fast port scanner"
+    check: "rustscan --version"
+    install:
+      macos: "brew install rustscan"
+      debian: "curl -sL https://raw.githubusercontent.com/RustScan/RustScan/master/install.sh | bash"
+      arch: "yay -S rustscan"
+
+  - id: subfinder
+    name: subfinder
+    category: recon
+    description: "Passive subdomain enumeration"
+    check: "subfinder -version"
+    install:
+      macos: "brew install subfinder"
+      go: "go install -v github.com/projectdiscovery/subfinder/v2/cmd/subfinder@latest"
+
+  - id: amass
+    name: amass
+    category: recon
+    description: "In-depth attack surface mapping"
+    check: "amass -version"
+    install:
+      macos: "brew install amass"
+      go: "go install -v github.com/owasp-amass/amass/v4/...@master"
+
+  - id: httpx
+    name: httpx
+    category: recon
+    description: "Fast HTTP probing"
+    check: "httpx -version"
+    install:
+      go: "go install -v github.com/projectdiscovery/httpx/cmd/httpx@latest"
+
+  - id: nuclei
+    name: nuclei
+    category: recon
+    description: "Template-based vulnerability scanner"
+    check: "nuclei -version"
+    install:
+      macos: "brew install nuclei"
+      go: "go install -v github.com/projectdiscovery/nuclei/v3/cmd/nuclei@latest"
+
+  - id: katana
+    name: katana
+    category: recon
+    description: "Next-gen web crawler"
+    check: "katana -version"
+    install:
+      go: "go install github.com/projectdiscovery/katana/cmd/katana@latest"
+
+  - id: theHarvester
+    name: theHarvester
+    category: recon
+    description: "Email/subdomain OSINT gathering"
+    check: "theHarvester -h"
+    install:
+      debian: "sudo apt install theharvester"
+      pip: "pip install theHarvester"
+
+  - id: sherlock
+    name: sherlock
+    category: recon
+    description: "Username enumeration across social networks"
+    check: "sherlock --version"
+    install:
+      pip: "pip install sherlock-project"
+
+  # ─── WEB ───
+  - id: ffuf
+    name: ffuf
+    category: web
+    description: "Fast web fuzzer"
+    check: "ffuf -V"
+    install:
+      macos: "brew install ffuf"
+      go: "go install github.com/ffuf/ffuf/v2@latest"
+
+  - id: gobuster
+    name: gobuster
+    category: web
+    description: "Directory/DNS busting"
+    check: "gobuster -h"
+    install:
+      macos: "brew install gobuster"
+      go: "go install github.com/OJ/gobuster/v3@latest"
+
+  - id: feroxbuster
+    name: feroxbuster
+    category: web
+    description: "Recursive content discovery"
+    check: "feroxbuster --version"
+    install:
+      macos: "brew install feroxbuster"
+      cargo: "cargo install feroxbuster"
+
+  - id: sqlmap
+    name: sqlmap
+    category: web
+    description: "Automatic SQL injection tool"
+    check: "sqlmap --version"
+    install:
+      macos: "brew install sqlmap"
+      debian: "sudo apt install sqlmap"
+      pip: "pip install sqlmap"
+
+  - id: nikto
+    name: nikto
+    category: web
+    description: "Web server scanner"
+    check: "nikto -Version"
+    install:
+      macos: "brew install nikto"
+      debian: "sudo apt install nikto"
+
+  - id: wpscan
+    name: wpscan
+    category: web
+    description: "WordPress vulnerability scanner"
+    check: "wpscan --version"
+    install:
+      macos: "brew install wpscan"
+      gem: "gem install wpscan"
+
+  - id: dalfox
+    name: dalfox
+    category: web
+    description: "XSS scanning and parameter analysis"
+    check: "dalfox version"
+    install:
+      go: "go install github.com/hahwul/dalfox/v2@latest"
+
+  - id: arjun
+    name: arjun
+    category: web
+    description: "HTTP parameter discovery"
+    check: "arjun -h"
+    install:
+      pip: "pip install arjun"
+
+  - id: curl
+    name: curl
+    category: web
+    description: "HTTP client — essential for everything"
+    check: "curl --version"
+    install:
+      macos: "brew install curl"
+      debian: "sudo apt install curl"
+
+  - id: jq
+    name: jq
+    category: web
+    description: "JSON processor for API hacking"
+    check: "jq --version"
+    install:
+      macos: "brew install jq"
+      debian: "sudo apt install jq"
+
+  - id: mitmproxy
+    name: mitmproxy
+    category: web
+    description: "Interactive HTTPS proxy"
+    check: "mitmproxy --version"
+    install:
+      macos: "brew install mitmproxy"
+      pip: "pip install mitmproxy"
+
+  - id: testssl
+    name: testssl.sh
+    category: web
+    description: "TLS/SSL configuration tester"
+    check: "testssl.sh --version"
+    install:
+      git: "git clone https://github.com/drwetter/testssl.sh.git && cd testssl.sh"
+
+  - id: wafw00f
+    name: wafw00f
+    category: web
+    description: "WAF fingerprinting"
+    check: "wafw00f --version"
+    install:
+      pip: "pip install wafw00f"
+
+  - id: commix
+    name: commix
+    category: web
+    description: "Command injection exploitation"
+    check: "commix --version"
+    install:
+      pip: "pip install commix"
+
+  # ─── PASSWORDS ───
+  - id: hashcat
+    name: hashcat
+    category: passwords
+    description: "GPU password cracking"
+    check: "hashcat --version"
+    install:
+      macos: "brew install hashcat"
+      debian: "sudo apt install hashcat"
+
+  - id: john
+    name: john
+    category: passwords
+    description: "John the Ripper password cracker"
+    check: "john"
+    install:
+      macos: "brew install john-jumbo"
+      debian: "sudo apt install john"
+
+  - id: hydra
+    name: hydra
+    category: passwords
+    description: "Network login cracker"
+    check: "hydra -h"
+    install:
+      macos: "brew install hydra"
+      debian: "sudo apt install hydra"
+
+  # ─── NETWORK ───
+  - id: wireshark
+    name: wireshark
+    category: network
+    description: "Packet analyzer"
+    check: "tshark --version"
+    install:
+      macos: "brew install wireshark"
+      debian: "sudo apt install tshark"
+
+  - id: tcpdump
+    name: tcpdump
+    category: network
+    description: "Command-line packet capture"
+    check: "tcpdump --version"
+    install:
+      macos: "brew install tcpdump"
+      debian: "sudo apt install tcpdump"
+
+  - id: netcat
+    name: nc
+    category: network
+    description: "Netcat — Swiss army knife for TCP/UDP"
+    check: "nc -h"
+    install:
+      macos: "brew install netcat"
+      debian: "sudo apt install netcat-openbsd"
+
+  - id: socat
+    name: socat
+    category: network
+    description: "Advanced netcat replacement"
+    check: "socat -V"
+    install:
+      macos: "brew install socat"
+      debian: "sudo apt install socat"
+
+  - id: sslscan
+    name: sslscan
+    category: network
+    description: "SSL/TLS cipher enumeration"
+    check: "sslscan --version"
+    install:
+      macos: "brew install sslscan"
+      debian: "sudo apt install sslscan"
+
+  # ─── FORENSICS ───
+  - id: binwalk
+    name: binwalk
+    category: forensics
+    description: "Firmware analysis and file carving"
+    check: "binwalk --help"
+    install:
+      macos: "brew install binwalk"
+      pip: "pip install binwalk"
+
+  - id: exiftool
+    name: exiftool
+    category: forensics
+    description: "Metadata reader/writer"
+    check: "exiftool -ver"
+    install:
+      macos: "brew install exiftool"
+      debian: "sudo apt install libimage-exiftool-perl"
+
+  - id: steghide
+    name: steghide
+    category: forensics
+    description: "Steganography tool"
+    check: "steghide --version"
+    install:
+      macos: "brew install steghide"
+      debian: "sudo apt install steghide"
+
+  - id: foremost
+    name: foremost
+    category: forensics
+    description: "File carver"
+    check: "foremost -V"
+    install:
+      debian: "sudo apt install foremost"
+
+  - id: strings
+    name: strings
+    category: forensics
+    description: "Extract printable strings from binaries"
+    check: "strings --version"
+    install:
+      debian: "sudo apt install binutils"
+
+  - id: file
+    name: file
+    category: forensics
+    description: "Identify file types"
+    check: "file --version"
+    install:
+      debian: "sudo apt install file"
+
+  - id: xxd
+    name: xxd
+    category: forensics
+    description: "Hex dump utility"
+    check: "xxd -h"
+    install:
+      debian: "sudo apt install xxd"
+
+  - id: volatility
+    name: volatility
+    category: forensics
+    description: "Memory forensics framework"
+    check: "vol -h"
+    install:
+      pip: "pip install volatility3"
+
+  # ─── REV / PWN ───
+  - id: gdb
+    name: gdb
+    category: pwn
+    description: "GNU debugger"
+    check: "gdb --version"
+    install:
+      macos: "brew install gdb"
+      debian: "sudo apt install gdb"
+
+  - id: r2
+    name: r2
+    category: reversing
+    description: "Radare2 reverse engineering framework"
+    check: "r2 -v"
+    install:
+      macos: "brew install radare2"
+      debian: "sudo apt install radare2"
+
+  - id: objdump
+    name: objdump
+    category: reversing
+    description: "Display object file information"
+    check: "objdump --version"
+    install:
+      debian: "sudo apt install binutils"
+
+  - id: checksec
+    name: checksec
+    category: pwn
+    description: "Check binary security properties"
+    check: "checksec --help"
+    install:
+      pip: "pip install pwntools"
+      debian: "sudo apt install checksec"
+
+  - id: ropper
+    name: ropper
+    category: pwn
+    description: "ROP gadget finder"
+    check: "ropper --version"
+    install:
+      pip: "pip install ropper"
+
+  - id: one-gadget
+    name: one_gadget
+    category: pwn
+    description: "Find one-shot RCE gadgets in libc"
+    check: "one_gadget --version"
+    install:
+      gem: "gem install one_gadget"
+
+  # ─── CRYPTO ───
+  - id: openssl
+    name: openssl
+    category: crypto
+    description: "Crypto toolkit — encode, decode, certs"
+    check: "openssl version"
+    install:
+      macos: "brew install openssl"
+      debian: "sudo apt install openssl"
+
+  - id: sage
+    name: sage
+    category: crypto
+    description: "Computer algebra for crypto CTFs"
+    check: "sage --version"
+    install:
+      macos: "brew install sage"
+      debian: "sudo apt install sagemath"
+
+  - id: rsactftool
+    name: RsaCtfTool
+    category: crypto
+    description: "Automated RSA attack tool"
+    check: "python3 RsaCtfTool.py -h"
+    install:
+      git: "git clone https://github.com/RsaCtfTool/RsaCtfTool.git"
+
+  # ─── AD / INTERNAL ───
+  - id: impacket
+    name: impacket
+    category: ad
+    description: "Network protocol implementations for pentesting"
+    check: "python3 -c 'import impacket'"
+    install:
+      pip: "pip install impacket"
+
+  - id: enum4linux
+    name: enum4linux
+    category: ad
+    description: "SMB/NetBIOS enumeration"
+    check: "enum4linux -h"
+    install:
+      debian: "sudo apt install enum4linux"
+
+  - id: smbclient
+    name: smbclient
+    category: ad
+    description: "SMB/CIFS client"
+    check: "smbclient --version"
+    install:
+      debian: "sudo apt install smbclient"
+
+  - id: crackmapexec
+    name: crackmapexec
+    category: ad
+    description: "Network service exploitation (now NetExec)"
+    check: "nxc --version"
+    install:
+      pip: "pip install git+https://github.com/Pennyw0rth/NetExec"
+
+  - id: bloodhound
+    name: bloodhound
+    category: ad
+    description: "Active Directory attack path analysis"
+    check: "bloodhound-python -h"
+    install:
+      pip: "pip install bloodhound"
+
+  - id: responder
+    name: Responder
+    category: ad
+    description: "LLMNR/NBT-NS/mDNS poisoner"
+    check: "python3 Responder.py -h"
+    install:
+      git: "git clone https://github.com/lgandx/Responder.git"
+
+  # ─── GENERAL ───
+  - id: python3
+    name: python3
+    category: general
+    description: "Python — duct tape of security"
+    check: "python3 --version"
+    install:
+      macos: "brew install python3"
+      debian: "sudo apt install python3 python3-pip"
+
+  - id: go
+    name: go
+    category: general
+    description: "Go — modern security tooling language"
+    check: "go version"
+    install:
+      macos: "brew install go"
+      debian: "sudo apt install golang-go"
+
+  - id: git
+    name: git
+    category: general
+    description: "Version control — clone every repo"
+    check: "git --version"
+    install:
+      macos: "brew install git"
+      debian: "sudo apt install git"
+
+  - id: docker
+    name: docker
+    category: general
+    description: "Container runtime for labs and tools"
+    check: "docker --version"
+    install:
+      macos: "brew install --cask docker"
+      debian: "curl -fsSL https://get.docker.com | sh"
+
+  - id: tmux
+    name: tmux
+    category: general
+    description: "Terminal multiplexer for CTF sessions"
+    check: "tmux -V"
+    install:
+      macos: "brew install tmux"
+      debian: "sudo apt install tmux"
+
+  - id: pwntools
+    name: pwn
+    category: pwn
+    description: "pwntools CLI (via python module)"
+    check: "python3 -c 'import pwn'"
+    install:
+      pip: "pip install pwntools"
